@@ -1,0 +1,60 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <title>Cine Interactivo 🎬</title>
+  <link rel="stylesheet" href="{{ url_for('static', filename='style.css') }}">
+</head>
+
+<body>
+  <h1>🎥 ¿Qué quieres ver hoy?</h1>
+
+  <div class="menu">
+    <a href="#infantil" class="btn">🐭 Infantil</a>
+    <a href="#romance" class="btn">💖 Romance</a>
+    <a href="#suspenso" class="btn">🕵 Suspenso</a>
+    <a href="#terror" class="btn">👻 Terror</a>
+  </div>
+
+  <!-- INFANTIL -->
+  <section id="infantil" class="categoria">
+    <h2>🐭 Películas Infantiles</h2>
+    <div class="pelicula"><h3>Toy Story</h3><p>Los juguetes tienen vida propia.</p></div>
+    <div class="pelicula"><h3>Intensamente</h3><p>Las emociones dentro de una niña.</p></div>
+    <div class="pelicula"><h3>Monsters Inc</h3><p>Monstruos que asustan para generar energía.</p></div>
+    <a href="#" class="volver">⬅ Volver</a>
+  </section>
+
+  <!-- ROMANCE -->
+  <section id="romance" class="categoria">
+    <h2>💖 Películas de Romance</h2>
+    <div class="pelicula"><h3>Bajo la Misma Estrella</h3><p>Amor en medio de la adversidad.</p></div>
+    <div class="pelicula"><h3>Diario de una Pasión</h3><p>Un amor que perdura con el tiempo.</p></div>
+    <div class="pelicula"><h3>Yo Antes de Ti</h3><p>Una chica cambia la vida de un joven.</p></div>
+    <a href="#" class="volver">⬅ Volver</a>
+  </section>
+
+  <!-- SUSPENSO -->
+  <section id="suspenso" class="categoria">
+    <h2>🕵 Películas de Suspenso</h2>
+    <div class="pelicula"><h3>La Isla Siniestra</h3><p>Un misterio dentro de un hospital psiquiátrico.</p></div>
+    <div class="pelicula"><h3>El Origen</h3><p>Sueños dentro de sueños.</p></div>
+    <div class="pelicula"><h3>Fragmentado</h3><p>Un hombre con múltiples personalidades.</p></div>
+    <a href="#" class="volver">⬅ Volver</a>
+  </section>
+
+  <!-- TERROR -->
+  <section id="terror" class="categoria">
+    <h2>👻 Películas de Terror</h2>
+    <div class="pelicula"><h3>El Conjuro</h3><p>Basada en hechos reales.</p></div>
+    <div class="pelicula"><h3>La Monja</h3><p>Una presencia oscura en un monasterio.</p></div>
+    <div class="pelicula"><h3>Eso</h3><p>Un payaso demoníaco aterroriza un pueblo.</p></div>
+    <a href="#" class="volver">⬅ Volver</a>
+  </section>
+
+  <footer>
+    Proyecto creado por Uriel Cortés y Diego Geobani Gómez Briones — Grupo 306 
+  </footer>
+
+</body>
+</html>
